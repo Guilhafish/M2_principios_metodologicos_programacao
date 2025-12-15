@@ -1,0 +1,12 @@
+// ID        Dpz5wQdDxQxBAGm/0EdYLtxX9ZKQJ/r1c60+IvaY5obt0RkxyS1rMbI2yvh4SYsl41YKYMp8kZny5IBQv8nwAGoNcB9t7jBLMGM6TMlVn/Ma8uvOdQQKfJsX2q59fiGpXSHezKINezkvx9mnzoG4kLcJNHl5VxWTl5vtArgQS5PzLxVshn7LHcinu5VOX4paHyNtxWou7sn9loh8ZjNCfYWugh4/KbFLPyIRsAyeXSWfv9yFjij0NibuNNzLH69JHXWk3OhWEK1Z1WL1NimqSSba0CcogbG9y1Bc5nGAoUMPMfLgz1vFvQ5R5qlQ4f3T9I+RJSzLsRqr7Zcp/mPISBonXl1OX8GrsNwfuKeH0D4u4zx8LaD4gAL0Zaw0PkWMpxOEKh/JbyPJXt9FU5NIPD87i4hPDEqJV+i50ooljBxMfuZ+2z2SDHkwOXYUgmhEdylaiOHcmx1+LfbZAL+BGCj6XaCae0dtk+T+YmkISecGDDgO8HhGMJY1U3V/FffEUo8A8TS6JH3cH30D0p57sc2cwafVFguXCmsSSXU/p07ZhdCpKIm6IBa3cghcCviJfbEMtdBbANKYUjwoYa3LOG4TzOfF99qVqHqS5BAc8pGMlttrmDDvt9AEA0yXKPDNTVYiTfMbLeHj7JTO6VUXa29l51/GF8EQeJ7x2VF7tFHkeYq4qk3iG8XudCiXUruT27fo8J1lVe1ESvclcwrUvVQ2Nmuyhdki5HfDpcilQiMaL2lnN6lZU+XmlcXK+fhDlurXzcQRHkQ3+Q78saIZpewvIYhlP99TFiUl+TUSF4NMGGWzKKxFvhA9lBoQhBfSL182HEP43ZrtneNY7K7iIHoBdhdd25s0+rUfaq/2q+BxabLgv2hANym5oqEuqAef0v9ffjryJ0pDgdcHOVS1IFiYtGIf9k+Ibc3jwf3TD+Niv0ywBzAVJqOSV1bNUNX2DU7DQe0GonTl8361hukfzrVm0irBFgye5xOM8sYng6zgjVN9Uvn4Yxi2o7W9Ib4siD3f3LZ+nknkNqbQWW3Ms6tUqiGfzu6JmeATRDQL37vTW/ZnyG4ddd3WrQrwf3yw6X4nG+rHp/7Dv48WIsgXVpZE08dyaoMDqM769jSE0o80s62GeJnb1jmP5kun1dtqWKtGpbkqSahInmTQjgBV6f8LxgUBeA==
+// DATE      02-12-2024 14:54:44
+// VERSION   Algorithmi 24.09
+
+
+BEGIN MAIN_PROGRAM_NAME
+        READ REAL numtele COMMA vbr COMMA vnu COMMA vval "Escreva o número total de eleitores de um município,\no número de votos brancos, nulos\ne válidos\n" 
+        DEFINE REAL pervbr SET ROUND_OPEN vbr DIV numtele ROUND_CLOSE MULT 100
+        DEFINE REAL pervnu SET ROUND_OPEN vnu DIV numtele ROUND_CLOSE MULT 100
+        DEFINE REAL pervval SET ROUND_OPEN vval DIV numtele ROUND_CLOSE MULT 100
+        WRITE "a percentagem de votos brancos: "  COMMA pervbr  COMMA "%\na percentagem de votos nulos: "  COMMA pervnu  COMMA "%\na percentagem de votos válidos: "  COMMA pervval  COMMA "%" 
+    END MAIN_PROGRAM_NAME

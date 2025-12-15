@@ -1,0 +1,21 @@
+// ID        RZw10g9foQzmAPev5q5Lk7up9D0EdY5xqkvyz+R6UZYypi7Ec2N9pmnNVrJZsxHnuJ/FD2NUiXaq4E7AgjefhDvkuDg2i22uTJRHVkfxFDizoalBXylccyCTQy84UXlwVcmAHO+R4cXwM3uQM+WuISJ9lY2E5j8oCXyrGWVTtcHMx21Ix12sLSmfEOj6bmfHHYtVx3dn5jBeX8P4vx3u8draixU/PXouNrwnO6tYQZQJEENbc69swQ1auX/B62OWZSApGziSfhhuSdLfcmun6v0IuXLFtIBTwX6GQilEj9H7WQqzbjEG2TuX6j2wEO98sKFpSOa0YqHmS1U9zCnkXvqSOP3Eyo27RK88ymSTFDmHxj8+aT1ItBwXYCE/GVSWoUY4C4B8UyYhlWMXTH6/uYCtS2beuqUbsSdS1uhrXsAjPDOdIg5p476hqf5Su5gCLxbEdCdA6Zd0i3SvPA3BZ5rxfyiW3KookO0/rrDGSYE8YvQUH8Y+ULcuKl3q2VMuu7YIPxz1ben45p4vW6Kjrptj5fG2gK6+1n0DqZhwWV+/Y+hgg5DxK0VrKISDLKI0DnbSiljXcZNAYE9VbR4zLzrfr4Ug6998qKhxvFVHGijuESxc9qVZv/0omYbpaZUe982Z5yOoPdYW4zLjSWtLd/YW1c4ELs3dcM5v0PftfWf2ye0H+VHfs8945F3GZBvug6lYMX6iJwRD8fvq+kdcTf/jmPqFBMDvnbs5Wn47X+i2f0SLn9S0BRMrVLjaXS/Inhuy2ru2ZMMXXGg5fGQVszqxMhiXBD9kLBBJGoLro9/fTMwSt+ZvNWr4LrpE0st1qt3pKnIAzOuzbEpUzO319e7n5o6zNhcedhRnEUZa3sYDrZPPWn75nRJE1mSMejf98G9TTcmRqQAbxgHLPUMe7TjjkqzH6MlPh8Aa9OK0t81hz56gPDTxHYvvveJEmzVZm7tW4Wr+hLeIMc0mY40pXixMvTAIbV4jRf0hL2mUd8d6otz7KiTh25dee/ALAHDh/w34DaJ4
+// DATE      18-11-2024 15:04:21
+// VERSION   Algorithmi 24.09
+
+
+BEGIN MAIN_PROGRAM_NAME
+        READ INTEGER nota "Escreva a sua nota final." 
+        IF nota GREATHER_THAN 20 
+            WRITE "Nota Inválida" 
+        ELSE
+            IF nota GREATHER_OR_EQUAL 10 
+                WRITE "Positiva" 
+            ELSE
+                IF nota LESS_THAN 10 
+                    WRITE "Negativa" 
+                END IF
+
+            END IF
+
+        END IF
+    END MAIN_PROGRAM_NAME

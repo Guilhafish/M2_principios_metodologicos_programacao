@@ -1,0 +1,29 @@
+// ID        +pzVwT9DLAzwALi/MWXOTBZlM9YDyzPKre1hM4vmnh45st9BSgvRRLpC9uUM3jg31hXw8oD0XX/LGnnllhyqt9IJRMz532RCT8fdCmmfkQanCtMkC+bFiVqUTmrFe6s7uUJEbpqBbCCpZKZBHq/5CnnhaEfVdWjPxo6ZxSzn6vy0eBnPk8/eCi7EKtpmDNDGbiPuVN91C/QTAhZVLy6OV6NALuOtPB2T/4Ley+pP9BcHGbOgPk29xyR8rfLCT7vVtTgYF1UhCJnjvaYHD6K4Nqw70q9H1Yn6U+CKJzq4Hs0eEo8pABT9Rqjw7YnIjBZYZoBlFDdBGA9Y5/LIgj4cw45AbhgQsqKB+THvuXtdVvsWF+iYo/DMLD7eqqdkVbJGKm+nei7rzHAfduK8U65Fp4t/yONGs1SslbIZvapJpHuA/zoqpn42vw+/6fZYoWhXTHW7wpzPcmkckorwJ5UmAu2EOdNNpCkKOTdV5Pmc3CvvGJd5pflQq8TepOnR7GruGj0KDYiX2OwEJ15Qxq1CfZkb9gRgb7VVYGYPaP5G6E+LvXqBwFlrZb9s1St5weHaSw1lSGx1oYznDuX9DQm1gBfASLqKbwuFLP8NNB88ZPvNeeiNy8Q+REeUYElAf0hBxO7E6Q81aNjnsz7+iVWdnoBDM3uuwM33jWhU9cyb5kgw/U9yXHj4ZB7x8utcqX2oiNn+RDRBYQALHadzd7Mchs1AyToZYyswtknXjdLVVzUTLhJj5+7EiuAKDotZV6h5G7F9vHMjGjQPltFYdWslIjeJDtZVk2sO4xpO5d/qqrZaq+06xIsJuj6+ZUGvJ9QdXSKlbbmt0QKTyB9uRXubGCUUR1jzooMCMFPVeoG0BzMupHmt4rJFbJdPz11JKLJ0t2Qvmbh0poJ6OzRT8a90FrtaMtrEM58kmPc2NMHI8Y/scDzqPIZoIqZyQpGVtMtvgJnwUo9jGQZ/xcU2N1p6RDZSD0ZB11/5Wv0WrVSOkmOejOfAFHh4zlUZPfZyQcpQvRx7Q15iFdMYLc5dqJgWFvw82bPQMlzo/Sno0Fi2BGYkYYlP5TXXao8Hn6Ke41qPNk/Z5mpd69o0wb63m1Jle+WME6PIZj5CbeFUWba+ZLmwOysCqnRW1/aEepWZb9N8szr4JwQP8Uwx78C6FKqg/g39psBrlw7tzGpKtefRy9vmSp4u0MMA3prwCeAFIng=
+// DATE      18-11-2024 15:10:35
+// VERSION   Algorithmi 24.09
+
+
+BEGIN MAIN_PROGRAM_NAME
+        READ REAL val COMMA quant "Escreva o valor e a quantidade das compras." 
+        DEFINE REAL desc SET 0.0
+        DEFINE REAL sub SET 0.0
+        IF quant GREATHER_THAN 300 
+            EXECUTE desc SET val MULT 0.25
+            EXECUTE sub SET val SUB desc
+            WRITE "Você irá ter um desconto de 25%,\no valor agora é "  COMMA sub 
+        ELSE
+            IF quant LESS_THAN 150 
+                EXECUTE desc SET val MULT 0.05
+                EXECUTE sub SET val SUB desc
+                WRITE "Você irá ter um desconto de 5%,\no valor agora é "  COMMA sub 
+            ELSE
+                IF quant LESS_THAN 300 
+                    EXECUTE desc SET val MULT 0.10
+                    EXECUTE sub SET val SUB desc
+                    WRITE "Você irá ter um desconto de 10%,\no valor agora é "  COMMA sub 
+                END IF
+
+            END IF
+
+        END IF
+    END MAIN_PROGRAM_NAME

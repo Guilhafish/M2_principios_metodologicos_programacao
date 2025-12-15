@@ -1,0 +1,11 @@
+// ID        y5z70T9aUWiVAPFX3G9RZZ9u95krqspOgs06jg5TmFv/eQgbAaKfiloC/kVpBTsfTz3rcKGevC4CniENW0b9+w+jGm6+VRU+f9T0mAIKqcuGi5OF5bMwVyQqcqUlYopQ92EMeFr5OHs1cRfMSjBTTV1b3t4P2bSJEG84Pkk7s3klFpo98LORhv3mLNjYdgrU7wwCImxlfYRGPqpbHta90tLedOjl7UYkgwdkdrqmfhfEjqsdup63JOswjzs6aTUmEFeVf/bZcAd597msgIL23TSlqiL+rDL4X4RZXbuX3cNYn9hboP3TIyzoP0XYRg8m5FiCVi0IrWLypzZBW1hd0NIb9U0jBqD22ucTz2cH/mGxCTzceSQtHdNOGydjq/wtvIeviWvNg/laJ2x9o0L9fij2tD/Y/UJ2CwxpU7bcxRWDsIC2w1s3KF5EVFy6AqqJdVoUanBYq7lmdG8CY1PbM6FD9mo4ThpM0cZwJ7f6+1mcycoVoALMNnd/aLbfqbL7QxqGc5gzsytp8NMffuVzUxB2nEV4N0jxI+nWHHpF4xRFjba9b6CctSfSGx+51zaqGEEUMx8FkpYGXo0KrHhhVUdkItlhyJDzzNvTv0GYxYq12VmDBckz3E4dN/B5hafkSSSeYYR2TAPW/IjhnNC9X0sSjXWN5oFtOdoQlywdUUWatqc0f5dotgv9m7H9f9rWMSQQ4vVjdb9XWf5z+XXxrSeMuoL3C386qbwo/1ExWBkoWTfHJulVEXGjxSLC1JTvDdVWCMbTxCv/cGhRD9BcL5q3bhy2s1wtvSIm9cfdtTq3lxN8MD91pZZHsLW+pcm1W3S5twnucLh6kve2O2mM45v2Y8ChmGx6z91C6o3/iDMPYcHilMJ0/si0bbKANUMerva7gAUaeKUEua48I8aXYveurIi4uiXkBeLqwDEF+B2SMnWlsYY6SAYvDC/JmHYRJJSQyolGZnQ+UYYMZAEfeaNQs/wAWI4jPbJ8PSaAZyFKnj4or8vcD4HzQYPes5LxKA+CT8H/I+dWan2pzrw17+ke5dWur7q7pZA3KdA7AEKi/osADcJ4
+// DATE      02-12-2024 15:09:34
+// VERSION   Algorithmi 24.09
+
+
+BEGIN MAIN_PROGRAM_NAME
+        READ REAL salm COMMA prea "5- Escreva o salário mensal atual de um funcionário\ne o percentual de reajuste" 
+        DEFINE REAL div SET prea DIV 100
+        DEFINE REAL nsal SET salm SUM ROUND_OPEN salm MULT div ROUND_CLOSE
+        WRITE "O novo salário é "  COMMA nsal 
+    END MAIN_PROGRAM_NAME

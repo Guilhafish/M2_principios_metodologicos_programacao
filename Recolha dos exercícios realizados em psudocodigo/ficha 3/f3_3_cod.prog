@@ -1,0 +1,12 @@
+// ID        Dpx8wQFb7QxwACq/Bpw8NogyIWgvajXcNMqa6utmnkwQVA1b1EA7Aqvkek/L5CffgxjJ0aTS5tnn0/83BC3sJSVx+2GL+c0VtBHkBrIIwFDKPMR82+IvKGcy39xtH84pbrNtbsljB7s/tS6YPZHH39+5wQ7dT5B3vXBDio/LWhvuCQXadOrvPwsCrrAtyYPfyMWe9g5SUZcGvRU4qxRWTn+9NS46RV5PIDT/BcmqVAqLuq1ifFGWFbqD5FPiqauhnqgiaJYwM5+XA+Pp5z0m5I2SRbvzxeTejvWDOaIM1WvGJKtE7SxrxG+sah6vYk9/EQBK/pe00chUrYk2je0NIZiPul9Kxm0nt9/RAlp0oRTl8hi5WZIUXLS3xy3ZJhvipmbbEcMqLzYXDR7MeWVenPWRuBzF4Mc+5Yp/iDCB/6hCIEi96mT+I2d4bQB0hYbxLNXrBcTzFroD9mrZIhAkXeLTDzwzxOOw6oWdduA9W4+2oCZoT1iobRTpTDKKcfYOVD6fqP/vWMD5r4Mbm3v+w+Sy9is5cw/yZ67h8uMLDfb5b/fveKtKYBDaub+AVYqE1rQ/edP53qdqC9DL+b6PiVu4LWTBGP53YJy752j+YLWKa9r3tAcASqCwlKelK7t+qZLRLTW0ozqZ7j1S0GNDvtIYRqQwALXcQkSfplQzy+8juzHdGe/hK2ivmJO1nnZyCiLlUrePcRApvi/jfFe/ZEqw+PD+KTvYc8E/FMAqcWw1QJHtMgMTkP1lvFp60lmav7r5NrMep2/vZxvHCkrn0ta0NIVnPPcOc5iaIImzMAwSX5HAqKLmnHMlcxTnICfQe19mVA+VCpd5QTaL2qFMRTqjbhZyF1ji2oikTo6jnZl76+s9ODa9FuaEw3kmGdhFkjNxJXZZwdWd43ngVBPGC1P89r2AAuNaz/fYil9+5fUaEMJKPjzt74ZkUjH5kt83bsRJt5Bt1lYDlDCc5ctB6MCje1QEUzAslG/xjURGwMA5W8cXsXn66dLKzVtm+fe17XBubO4Y4JsAAJr/CT4FsHg=
+// DATE      20-11-2024 12:53:46
+// VERSION   Algorithmi 24.09
+
+
+BEGIN MAIN_PROGRAM_NAME
+        READ REAL num1 COMMA num2 "escreva 2 numeros" 
+        DEFINE REAL som SET 0.0 COMMA mult SET 0.0
+        EXECUTE som SET num1 SUM num2
+        EXECUTE mult SET som MULT num1
+        WRITE "O resultado da soma dos 2 numeros\nmultiplicados pelo primeiro dá:\n"  COMMA mult 
+    END MAIN_PROGRAM_NAME

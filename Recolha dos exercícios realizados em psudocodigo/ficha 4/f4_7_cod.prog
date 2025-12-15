@@ -1,0 +1,12 @@
+// ID        e5yhwQFXHQjFAM2/QuVINdhjmjrtUaRjvF6js1k0iwNJxb8DegX+NF5In+I15lCyGcPYrkFZEuE1NNCpk/VcO8FTsva+rKqUqA8SjKDc2dPnALZKF7m2VC69zxjb2ADvQRt/Q0sJfh6bLve77VR1o9XLuUPV9vUpEOYb0uBcDCJrB4WowG7pV84HXpjJO6fz8Zm0gkgVLqA84+YXySZ952+p2XyI6DcyIN2NOMCFQJGRRNVGKDPjnurkl0Mmrp9kbgKrMcA8fnCa5M15qtgP/fgP7xwd4VD+JaVs5dcgAlbcIh2iFOxJfTCQXC5NAnOJT53ITEEf2s/0FrDnnR2hPlLIv6aYLZmYC2LSikonWHAAvKORrTmxEovKPF253HcMrkqdOT92J6mKfyRGzPTbnZOFYFt0m1eDfrQD/rmfvwGOImI6H7RTeakVwpR5lq8WYsc+oFTsQL67S9RNYxOfRn20ZRdKAPp6Ok3nNu4CdXK89oagw4Kt82fqnZyetEmJjzOSZGGTVtqn6UeF0pNlzBguEJzKEzIqO1OZ+2Dc/wu3q0s7T2C4He3mT+s+ewF1fiENCX/Qi/M4+V1K6Xbll9gthYrSmUtcz3Qs+8LfI2M71hCGIYfrZltxm9sTnsUiftCcEBrrxp5TBeVcZcPZ82b9MKB8cmE9rWM8sYPvGok0i6vEnWzSsWP8N72uqj4gwv/CmH60lcTqrcSYqohFF8xclHRqLajZQ9SnwPnbS6eyYuZ6BsZmixSgatiM6erxuqOBDCO9yb+/qynlsa7Fbhd5sgpeV5g4dhETPSsc2PyEF4pcD31Iwgnys5Iryin2vc11p4QjYanQEw+j3rI4M/4D1BYomSf43tGrc6QOOl/q7g0O/UnO62uo2aWDDnguz9pomvvL+k7/xHd7Ejjdd2lGG+UaFo5LzGWl2PJqbNYD3hv13OxmaMfNoO9XWnensZgjxw6nyoXFd7x/IVwEwQ2c8LHbiZobp17Anu4P6rPXhfBiajTadDoEXFMOgD5SjYkMFr61FnI0GGM+l6JEiRuwpEfrAq/r4FalCCknjsmjpvqEapqmdSyJMFjGvqaq8fY7YfstPidRTfHPBAZEWxv8N+XDKXPH5WPVSLNVtC35Hbu9bU8+p+CGAKSifwmbBQB4
+// DATE      02-12-2024 15:50:33
+// VERSION   Algorithmi 24.09
+
+
+BEGIN MAIN_PROGRAM_NAME
+        READ REAL ncar COMMA vtov COMMA sfix COMMA pcv "Escreva o número de carros vendidos,\no valor total de suas vendas,\no salário fixo e o\nvalor que recebe por carro vendido." 
+        DEFINE REAL com SET ncar MULT pcv
+        DEFINE REAL vven SET vtov SUB ROUND_OPEN vtov MULT 0.95 ROUND_CLOSE
+        DEFINE REAL sfin SET sfix SUM com SUM vven
+        WRITE "o salário final do vendedor é "  COMMA sfin 
+    END MAIN_PROGRAM_NAME

@@ -1,0 +1,19 @@
+// ID        sZyVwQ9fyAh3ADd/m+ULLJStvFZwd65KSXFQrXq1xuVzBGaAF2p9glPyVAjHIGfKeF9WrmQKf1ZBWiu4nO8HAQgr22mIVjG6dF+VzrXOLBMwGRXEq7+xs8ff2A3OMpuY6kIEYB68fvsz4MjnQynqegjvJx/fcfo4zRY13J4oXnv3aamMmLBjtaU66cx4umK0R5whS1qMC1zwBzSF7nPY9ltfGf+vaLsd3w0kpv65xcrHh9GPPPP/4JDvwAVLSIBXhvJYnd+r5xJ49dMMp0f8cpM0LCnITH56rsfq5whkQ9UM6d7eHbP14tzHcpYxFxZecTIXbhOe6AjmC7AyA65kICfD4XLA1oFL1Dn3VkA29nIki0Iq4Fey/sMAcEfYvkLYAiPJ31U1fZ6FqY/XOaZ0p6DFz/5bWbJdW7v0HlrXWWGYWhECWL/Xk0fE/Ud0n5aWlcHeb4yGF/YdMbXbNkvGs8o6543SuTHFEW8m0BBdshiGoEOehjhlexaUaXK5xRwpHQ7EhBprCfSazciq86PE9wANEpuzCkkeI90gGz9+KgnD/RORkoN61vQw4aeXtqLgIcvvp8ut33irED1ZnfY1K7s9k+qKZ9QwS3XcdmFlot86Q9dmNQnNfYniSdi08gOBfLqOsQ0IUFGa1Lyo+JYZ2v4wmyN145Kcrel/hlz66BU1vr+KzqmXa11LpCcCuR25n9L/Ep7Ca4LMOY6Xunx7DrPsxa2jR1l+rOASNTUbSaAio6wp5UXj8Vul2Wxo427nuirRpVcgexnW70gzPpOUjZp5FkbV/AXcx1A+UlHIwhDZ4V2EwE5MT+/8pIYNLylLwgMQFyLzvunWqlk3WE2lv8nKAnTdiSKcDEYvgQC9KBviSIvs0G6LHT3ehsk8KHoi1r/DrLY2Vmb6I6HflHyD5q5GTt10FNPV8R2FQzL1NQQ3znTmZPsHtinhszteC1hDSsYqkrsX+zvpJhutt2tOl6Tna4fzfqy3W4yXoGSJdmYuAn3XBXE2LMc6+PKOR6HpuHKxJVmjuSxGRoIpg/tXjpkbxhKw2mWtfRIy7kF9UyBnhpUtpPIdgI9I5F9hDBBdvfpnqWTtfPPxljf9pauqzEh9GuCxABma/YtjBfN4
+// DATE      07-01-2025 11:14:29
+// VERSION   Algorithmi 24.09
+
+
+BEGIN MAIN_PROGRAM_NAME
+        DEFINE INTEGER q SET 0 COMMA w SET 3
+        DEFINE INTEGER tot SET 0
+        WHILE w DIFFERENT 0 
+            READ q COMMA w 
+            EXECUTE tot SET w SUM 2 MULT q
+            WRITE "\nO resultado da soma de W\ncom o dobro de Q é "  COMMA tot 
+            IF tot MOD 5 EQUAL 0 
+                WRITE "\n"  COMMA tot  COMMA " é divisível por 5.\n" 
+            ELSE
+                WRITE "\n"  COMMA tot  COMMA " não é divisível por 5.\n" 
+            END IF
+        END WHILE
+    END MAIN_PROGRAM_NAME

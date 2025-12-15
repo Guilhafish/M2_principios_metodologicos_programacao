@@ -1,0 +1,27 @@
+// ID        mpz9wQF/kQo7ADB/hNWq1X0zzs3NOo60sunxW28WFD3fcS+JQThPIHwoqqSu3/Wl2vyzaMP0ta3ecF+Bt3UH3TIlG0L96Dzu9eqjTXB5o6NGyS+4ZtF4GW03Sy99qeeU9mTCwkzIYw3CKgmclZeWBXESYYJIV87YeMfixwB2N9dKppILm7dRkJzEBlQCtUMIrymOO7Zyv8z/KKXHH3KJAtI5p1SGvvJEvmqm4MTXMtlTp0TE2X9CTCWHg4FGdsbtL1RUxhShwhv2n3o4xXNSPFJzxy4uB9t+TMuZBhVJsioOk2g1IhiiOstWIC9qkPnZbMLtXjk+pY1YJzw8dak+TTar5M1NedkSFXLaasO7v6PDpw4Uw5bXTdGk8RwnnBfUXcZkWqUEisZkltAIf2pbCwVE6aipUtuCiVzN010zZ8Q05+7l8sNcVGgoTM3r/YxfFRauzQ+NC/2PxHQv7YG1ji5ac1byRQ4He6SdFUSOj9zA8wGwP+WBqBjOguSZsq73SJGmZ+CvQfYAEMj7H80sQCzh6V4wy+uK6mZSJr98CVNLYkAReqtmPDD6NKJdqZXN+gCKVUfulstZxHwO3xTjl5DGttCtur4IkeekgWostnWfB7YBRqAiPnck1dMS636vyg+WE+j7E2vS5op2qT38IM8kcC26DvkZkUfMmGrVceUhTBCL3TRT1Q71KsMX9mCX4AlVYQu1nae9VrZedTz5ohwlplrrLbswFqGUcgKAInmYDIj3ZGuPJsqsm9JPDMWfVuHvbnmPil9LZcJUj3XbPoC+bylzVN5kM9HtwK/5JMu+8wzFG5Zcw7XMVGRWkb6xFX6V4AffSHTIzl2FDQYNsThf4V/WCexCtMMD0GmgYVBjoMYGRWvTR/aZn88eV1TdB33G+NiOk44rrdWZXYvfqj3tBjiBvVUOPOyFmsA8I4cs0jrGwJbAZNxDE4+5xHGUbMkO31vd/WtWAkx9kXichAGhd38nnC7f+pR4kNgWVeteCPhriwSfuvrvu3TBknf3BigYB/pU3rvIHW13omNxMZaDnl5WI2etHV2p3M7NQxHg/rP31Fo+EMp4QgBmocGQ5LQ2pHbAoprPgu85jjI2M7mhLXXoymD5+uDWQUKbT6u4zSYJqK3CnMMvcpGaXLkle7kuXffvueESMEj/gtuGzwV3Ekt1Krdc9iFdFVr+q8bl6nZ3FtTdVuBCAC/Z/4k/BSN4
+// DATE      18-11-2024 16:01:46
+// VERSION   Algorithmi 24.09
+
+
+BEGIN MAIN_PROGRAM_NAME
+        READ REAL pre "Preço normal da etiqueta.\n" 
+        READ REAL cp "Digite o método de pagamento, sendo que: 1 - à vista; 2 - cartão de crédito; 3 - em duas vezes; 4 - mais de 2 vezes." 
+        IF cp EQUAL 1 
+            WRITE "O valor a ser pago é: "  COMMA pre SUB pre MULT 0.15 
+        ELSE
+            IF cp EQUAL 2 
+                WRITE "O valor a ser pago é: "  COMMA pre SUB pre MULT 0.10 
+            ELSE
+                IF cp EQUAL 3 
+                    WRITE "O valor a ser pago é: "  COMMA pre 
+                ELSE
+                    IF cp EQUAL 4 
+                        WRITE "O valor a ser pago é: "  COMMA pre SUM pre MULT 0.10 
+                    END IF
+
+                END IF
+
+            END IF
+
+        END IF
+    END MAIN_PROGRAM_NAME

@@ -1,0 +1,18 @@
+// ID        rJwTxgNXLggoAMO/uZJNjC/Z1PcQtMxyOmmxPMlpKuktGjXhRwu1ITqAY+LDKsLsk/dv/WGXhwZBN6F8tsUpG78hipD9MCUc0BMUtuFb0+pSEXQPPJ/IFZ6ictMcJwII15e1Nl2da+NMO7VNTE34bLk2KJDO+G+t8x4PakJgn5S+6sT1BiF4jqd6Sxv1C8LL3c2mf8WuUd2b49vREQxbuoLk9vDPOeUpHaTJXd5ITGrfM8ecswGNdHF8PtaDYNZoV6lK2S5e9Ha+IASpU0mtbGJU7Ndyk5U+Ej0vriP60l7yLZfDomfOlmCXyrtqTpCrd8Plf2TfyecpVnVYmmfwCbbKv9jJHKGEeIXCEXkxq5DrJlA1jwazcdwO2bFUQ93skql/1D3lbS07CrfMeNxypN/E7+vNFWTxYHE/tOv1kQr9yVzqokhxTP/j1GwyOl9CUgXD7IeThfEvp3jfJgv7EyMgsqufKeR4MLpngMiRPWViv+1FnQuoB4wzQIIRg3rn29FQ3cv0vdCWIEPA+9u3i2Y9Jb3J6H0xDveSnJhQhm8DMSuL55uj6TVQGvjI2iPB/kI3EsX1GUJQllrNG8hyRCXZII/VZFQ06p+H/6GnK27tc7144P6Z97+X4+Dd+/b2zDT2rTc/xT/dAddEYSMFgjDyMUkKgvYFd5EEN63hYLQmakELsHqH9pSBfoUFnSp808kM+4s+FIK9otXVzzaJ8gE/iGeUvmRs46Bhv2mum5pgZgyD75+vAJpUyYd8m9Ox9PP5N5k7UgJKfLZdXMDC5gzOBN9KH+oVTSkC7n1Tm4e16nbA18OmHgZNlaUm/V4/d0BL8qf7FZcENbIVzLb4tiz6yjBbhPkwbPLxcYkOnszpfgqP81W2iRVJ2edvXW8UJjFOrufT56Qpg/Eh+LwduZMOBgLrOiMZ4i3eXMQQGdYgudmcoL1VOBRJOpYq51KgoFgKk7gs3i/LCYup6xYcU9OYM3cu4wIzC+0u2CiKgvy4kJQf6gmnvp14fCNc9coMqY05JLkvnn3Q5QAVqv9pXA2seA==
+// DATE      18-11-2024 15:25:05
+// VERSION   Algorithmi 24.09
+
+
+BEGIN MAIN_PROGRAM_NAME
+        READ INTEGER la1 COMMA la2 COMMA la3 "Escreva a medida dos lados do triangulo.\n" 
+        IF la1 EQUAL la2 AND la2 EQUAL la3 
+            WRITE "Triangulo Equilatero" 
+        ELSE
+            IF la1 EQUAL la2 OR la1 EQUAL la3 OR la2 EQUAL la3 
+                WRITE "Triangulo Isosceles" 
+            ELSE
+                WRITE "Triangulo Escaleno" 
+            END IF
+
+        END IF
+    END MAIN_PROGRAM_NAME

@@ -1,0 +1,16 @@
+// ID        mpx8wR9bpgwiALa/+omU5ZOaeK6rKmfSNbbHv6VrrRyIZRVmfQhOoa8lkoCTKIl7sQsg1hBaB2uFrCxWfDNOezICpyFpXrsWGiKAv0KRonzcDgU9LDzoEncPPZWBMMt/lFfnrXba66Bb1EUqYmsdz8yGZK9YuXBnbcivog0XpIpQdaVi/Ns/H7SncolFhltvNaC5Yd2COnNkbdJ7XQFrK/2/wmoFmksO8e3bYAiVHfDYasVinpOLeSeb5JGOO399jvpYzdcHKw3ORIFzHdymxxcA9+HJbSzlBj/ffstAydmZlPUvvLJ0rffeanXEuK0+TcVcujGKXpHrNd1o17QW9aWR4SonsCG9iDnuwsZ5/YYB1PUB3n9zaqk8LvBWgwLz1qxW30gIoFG8TnE8b/dIRaqjTaARhe4gIBtwV6Xf2pZAp/890J6f5g5Hnz3vFGOjdQodjDS9Hpf6BRNGM2mGVWP2p6iCNMQS8g3OONybRuccwZSr5W6jNsvubayaOGcwY85exmvBQBpzNSQN23wuYW7WwzpvwGTgh9/nX0cuA8FDopfKTSUk+3Vk4svCCCIMVWK9DdtlsQkejOUZ/BLwvR3p5Ennq8FMDXZDWVibyH1MJvV06dnkz8ij9fHIWc33xK4r8OJ8zFgM5rS+guRKrowUQC7d7G7gWe5jr5KxPyspDRnksvEc1Zirf9fjDUr39xtI2sXojU4ClJkjH/nQqWEdr+AJV5duziFaEdgFbzWihSQR/xhFxKK4OFXePo4uMunfOtO+tUMQV6xaOE/60HVbWAh1wi40FWcfM/Au4nkqs6b6WPh8ScGW0ratAG/7reUKcz+JTWgQH8ejUoHT3r2inCrl0b55ZC5Tmqe2wViG74a+4ojxYHL7gky69jLV3Y0ab32OxOzUH+wWP7SZRrTMU3HfKAIYiNFpWIIaAhgeMQoRohllcZZaPmrV68sha9luI54FRzXudeCGAMKa9wlnBXt4
+// DATE      07-01-2025 12:03:52
+// VERSION   Algorithmi 24.09
+
+
+BEGIN MAIN_PROGRAM_NAME
+        DEFINE REAL N SET 1
+        WHILE N DIFFERENT 0 
+            READ N 
+            IF N GREATHER_THAN 0 
+                WRITE "Número é positivo.\n" 
+            ELSE
+                WRITE "O número é negativo.\n" 
+            END IF
+        END WHILE
+    END MAIN_PROGRAM_NAME
